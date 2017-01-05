@@ -1,8 +1,9 @@
-# Welcome to the oldtimer-ig-osnabrueck.de wiki!
+# Willkommen beim oldtimer-ig-osnabrueck.de wiki!
 
-Hier beschreibe ich, welche Einstellungen wir vornehmen müssen, um die Module zu nutzen
+Hier gibt es Infos zur Nutzung der Webseite.
 
-Parkhaus
-Websitehelper
+Hier die Module:
+* [Parkhaus](https://github.com/rallek/oldtimer-ig-osnabrueck.de/wiki/Parkhaus)
+* Websitehelper
 
 
