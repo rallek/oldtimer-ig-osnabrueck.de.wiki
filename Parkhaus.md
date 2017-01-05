@@ -19,11 +19,3 @@ In einigen Fällen sind nur Querformat Bilder zugelassen. Und für das Titelbild
 
 ## Fahrzeug neu zuordnen.
 Es besteht die Möglichkeit, ein Fahrzeug für jemanden anderes anzulegen, um ihn zu unterstützen. Damit taucht aber das Fahrzeug beim Unterstützer im Benutzerprofil auf. Um das zu ändern, ist ein extra Feld, bei dem man den eigentlichen registrierten Benutzer auswählen kann, dem das Fahrzeug zuzuordnen ist. Gleiches gilt für die FahrzeugBilder. Doch damit ist das Fahrzeug nur markiert. Es muss anschließend dem Administrator Bescheid gegeben werden, damit er das dann in der Datenbank abgleicht. Es ist vorgesehen, das später zu automatisieren (siehe Ticket im [Modulestudio](https://github.com/Guite/MostGenerator/issues/857)).
-
-# Einstellungen
-diese Einstellungen sind nur von den Administratoren durchzuführen.
-## Bildgrößen
-Die größen der Bilder werden im Backend in der Konfriguration eingestellt. Das gilt auch für die Verkleinerungsfunktion. Diese ist nach der Installation bereits vorkonfiguriert.
-
-## Zugriffsrechte
-Als Zugriffsrecht muss der Gruppe der IG-Mitglieder das Recht "bearbeiten" eingeräumt werden.
